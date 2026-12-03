@@ -17,5 +17,3 @@ La pasarela captura y procesa los datos de las tarjetas de pago. TechEdu conserv
 ## Justificación de la decisión
 
 La modalidad mixta permite mantener cursos sin costo y generar ingresos que contribuyan al sostenimiento de TechEdu. La decisión precisa la información que debe mostrarse antes de comprar y el momento en que cada inscripción habilita el acceso al curso.
-
-prueba de acceso
