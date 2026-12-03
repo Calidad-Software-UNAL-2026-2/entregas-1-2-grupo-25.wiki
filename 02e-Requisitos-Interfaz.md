@@ -3,6 +3,13 @@
 _Interacciones con otros sistemas o servicios mencionados o inferidos
 (APIs, pasarelas de pago, servicios de notificación, etc.)._
 
-| Sistema/Servicio externo | Tipo de interacción | Justificación/Origen |
-|---|---|---|
-| | | |
+| ID | Sistema/Servicio externo | Tipo de interacción | Justificación/Origen |
+|---|---|---|---|
+| RI-01 | Pasarela de pagos | TechEdu envía la referencia de compra, el importe y la moneda, y recibe el resultado del cobro. Para un reembolso, envía la solicitud vinculada con la transacción y recibe su resultado. La pasarela captura los datos de la tarjeta. | Este requisito no funcional surge de la extensión del modelo verbal definido por el equipo. Se deriva de las necesidades del interesado NI-18 y NI-19 y se vincula con las necesidades de negocio N-2 y N-6. Se relaciona con RF-23, RF-24 y RF-27. La confirmación habilita RF-06 y RF-25. Controles RNF-12 y RNF-13. Proveedor y contrato por definir. |
+| RI-02 | Base de datos en la nube | El backend almacena y recupera datos que respaldan las funciones de TechEdu, como cuentas, cursos, inscripciones y progreso. | Se deriva de la persistencia en la nube, escrita explícitamente en el modelo verbal. Respalda RF-01, RF-06, RF-07, RF-08 y RF-16. MongoDB es la tecnología de referencia. Servicio y alcance de persistencia por confirmar. |
+| RI-03 | Servicio de almacenamiento y reproducción de contenido multimedia | TechEdu permitirá almacenar y actualizar los recursos multimedia de los cursos mediante el servicio externo y recuperarlos para su consulta o reproducción por los estudiantes inscritos. | Se infiere del modelo verbal, que contempla contenidos multimedia y lecciones en video. Se deriva de las necesidades de los interesados NI-04 y NI-11, vinculadas con las necesidades de negocio N-1 y N-3. Apoya RF-07, RF-08 y RF-09. |
+| RI-04 | Servicio de correo transaccional | Envío de confirmaciones de inscripción y compra a los estudiantes. | Se infiere de la comunicación del resultado de las inscripciones y compras. Se deriva de NI-03 y NI-18, vinculadas con N-2 y N-6. Se relaciona con RF-06, RF-24 y RF-25. |
+| RI-05 | Proveedor de identidad externo | Autenticación delegada mediante un proveedor de identidad, utilizando OAuth 2.0 y OpenID Connect cuando corresponda. | Se propone como interfaz inferida para atender NI-10, vinculada con N-5, y apoyar RF-02. La adopción de autenticación delegada requiere definición del equipo. |
+| RI-06 | Servicio de emisión y validación de certificados | Solicitud de emisión de certificados y consulta pública de su validez mediante un enlace. | Se propone a partir de NI-07, vinculada con N-3 y N-4, y de RF-17. El uso de un servicio externo y la validación pública requieren confirmación de alcance. |
+| RI-07 | Sistemas de empresas empleadoras | Intercambio de información sobre certificaciones mediante una API de consulta. | Se propone a partir de NI-16, vinculada con N-1 y N-3. El intercambio con sistemas de empresas requiere confirmación y carece actualmente de un requisito funcional asociado. |
+| RI-08 | Servicio de generación y exportación de informes | Envío de datos para generar informes y recuperación de archivos en formatos CSV o PDF. | Se propone como interfaz inferida de NI-15, vinculada con N-4 y N-5, para apoyar RF-20. El servicio externo y los formatos de exportación requieren definición del equipo. |
