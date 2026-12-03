@@ -6,7 +6,9 @@
 
 ## Funcionalidad adicional propuesta por el equipo
 
-_(redactar en lenguaje natural, mismo nivel de formalidad que el modelo verbal)_
+El equipo propone una oferta mixta de cursos gratuitos y de pago. El administrador configura la modalidad de cada curso y, si es de pago, indica el precio y la moneda. El estudiante consulta esta información en el catálogo y se inscribe directamente en los cursos gratuitos. Para comprar cursos de pago, puede agregarlos a un carrito, revisar el total y pagar mediante una pasarela externa. TechEdu activa la inscripción cuando se confirma el pago y genera un recibo electrónico disponible en el perfil del comprador.
+
+El administrador consulta el historial de transacciones, tramita reembolsos y configura descuentos o cupones. Cuando una venta genera una regalía, TechEdu la registra y permite al educador consultar un informe consolidado de sus ingresos por ese concepto.
 
 ## Requisito de calidad asociado
 
