@@ -12,10 +12,10 @@ El administrador consulta el historial de transacciones, tramita reembolsos y co
 
 ## Requisito de calidad asociado
 
-_(redactar aquí)_
+La pasarela captura y procesa los datos de las tarjetas de pago. TechEdu conserva las referencias de transacción para asociar el resultado del pago con la compra. La comunicación del flujo de pago utiliza TLS 1.2 o superior. Los datos personales de facturación que TechEdu almacene se cifran en reposo y la compra exige autenticación de dos factores. Antes de lanzar la beta, una auditoría externa del módulo de pagos debe reportar cero hallazgos críticos o altos. La aplicabilidad de PCI DSS y SAQ A se confirmará según la integración elegida.
 
 ## Justificación de la decisión
 
-_(por qué el equipo consideró necesaria esta extensión)_
+La modalidad mixta permite mantener cursos sin costo y generar ingresos que contribuyan al sostenimiento de TechEdu. La decisión precisa la información que debe mostrarse antes de comprar y el momento en que cada inscripción habilita el acceso al curso.
 
 prueba de acceso
