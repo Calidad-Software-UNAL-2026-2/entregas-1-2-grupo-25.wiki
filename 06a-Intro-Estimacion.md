@@ -1,8 +1,6 @@
 # 06a-Intro-Estimacion
 
-**TechEdu · Grupo 25 · Entrega 1 · Paso 6: estimación de esfuerzos, cronograma y presupuesto**
-
-> **Fuentes:** elaborado a partir de los Pasos 1 a 5 y de la hoja `Paso6_Estimacion_Cronograma_Presupuesto.xlsx`.
+> **Fuentes:** `Paso6_Estimacion_Cronograma_Presupuesto.xlsx`.
 
 ## 1. Propósito del documento
 
