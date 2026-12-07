@@ -270,5 +270,5 @@ La propuesta es de **36 semanas** (probabilidad cercana al 90 %), es decir, unos
 TechEdu cuenta con una estimación de **346,5 FP y 216 puntos de historia** conciliadas en **3.289 h de construcción**, un cronograma de **33,2 semanas esperadas** con < 1 % de probabilidad de cerrar en 26, y un presupuesto con línea base de **COP 297.608.000** y presupuesto total de **COP 327.368.800** (ver `06b`). La duración esperada supera las 26 semanas. Con base en la argumentación de la sección 7 (la carga no cabe, las dos técnicas coinciden, las dependencias impiden acortar con más personas, el recorte no basta y mantener 26 semanas sacrifica la calidad), se **propone ampliar el plazo a 36 semanas**, con una probabilidad cercana al 90 %.
 
 ## 9. Archivos adjuntos
-- `Paso6_Estimacion_Cronograma_Presupuesto.xlsx` (carpeta `02_Hoja_de_calculo`; arrastrar al editor de la wiki).
-- `gantt.png` y `curva_s.png` (en esta carpeta).
+- `Paso6_Estimacion_Cronograma_Presupuesto.xlsx`.
+- `gantt.png` y `curva_s.png`.
