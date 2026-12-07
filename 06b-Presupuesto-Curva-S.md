@@ -85,7 +85,7 @@ Los riesgos del Paso 5 están valorados como «Media» (50 %), salvo que el equi
 | RSG-10 (nuevo) | Proveedor de pasarela por definir o cambiado | Media | Alto | 4.480.000 | 50 % | 2.240.000 | 7 d de nueva integración y sandbox con 2 integrantes |
 | **Total** | | | | | | **29.300.000** | |
 
-El Paso 5 valoró casi todos los riesgos como «Media / Alto», por lo que la reserva varía por el costo si ocurre y no por la probabilidad. **[PENDIENTE]** Si el equipo diferencia las probabilidades de RSG-01 a RSG-08 (por ejemplo, RSG-02 y RSG-07 en «Alta», 70 %), debe dejar un comentario en cada issue y actualizar la hoja.
+El Paso 5 valoró casi todos los riesgos como «Media / Alto», por lo que la reserva varía por el costo si ocurre y no por la probabilidad. Se conserva la valoración del Paso 5. Si el equipo la diferencia más adelante (por ejemplo, RSG-02 y RSG-07 en «Alta», 70 %), deja un comentario con el motivo en cada issue y la hoja recalcula la reserva con el mapeo de 5 niveles.
 
 ### 2.2 Reserva de gestión (riesgos no identificados): COP 29.760.800 (10 % de la línea base)
 Se usa el extremo alto del rango habitual (5 % a 10 %). Razones: (a) la probabilidad de cerrar en 26 semanas es de < 1 %; (b) el proveedor de la pasarela aún no está definido (RI-01); (c) cambios no evaluados (RSG-04) que no entren en la contingencia.
