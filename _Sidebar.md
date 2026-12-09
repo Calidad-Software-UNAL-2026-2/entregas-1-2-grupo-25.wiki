@@ -20,9 +20,9 @@
 - Paso 7:
   - [[07a-Aplicacion-Normativa]]
   - [[07b-Molde-Caracterizacion-Proceso]]
-  - [[07c-proceso-Planificación]]
-  - [[07d-proceso-Diseño]]
-  - [[07e-proceso-Integración]]
+  - [[07c-Proceso-Planificación]]
+  - [[07d-Proceso-Diseño]]
+  - [[07e-Proceso-Integración]]
 
 - Paso 8:
   - [[08a-PMP]]
