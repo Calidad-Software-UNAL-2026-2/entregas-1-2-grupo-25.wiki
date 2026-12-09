@@ -1,4 +1,4 @@
-# Paso 07c — Proceso 6.3.1 Planificación del proyecto
+# Paso 07c - Proceso 6.3.1 Planificación del proyecto
 
 ## 1. Identificación del proceso
 
