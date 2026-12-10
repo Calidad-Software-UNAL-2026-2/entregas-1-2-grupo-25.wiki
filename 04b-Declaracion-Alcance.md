@@ -21,7 +21,7 @@ Fuentes. Modelo verbal TechEdu, su extensión con la oferta mixta de cursos grat
 
 | Tipo | Restricción |
 | --- | --- |
-| Gestión | Seis meses para la beta, un equipo de cinco integrantes y el presupuesto aprobado en el Paso 6, con sus reservas. |
+| Gestión | Seis meses desde el inicio del proyecto hasta el lanzamiento de la beta en producción, fijados por el modelo verbal; la operación asistida comienza después del lanzamiento y su duración se precisa en [[08a-PMP]] y [[08b-Contrato]]. Un equipo de cinco integrantes y el presupuesto aprobado en el Paso 6, con sus reservas. |
 | Tecnología | React (frontend), Node.js (backend) y MongoDB en la nube (RI-02), fijados por el modelo verbal, con una arquitectura modular alineada con MOD-01 a MOD-08 (RNF-10, RNF-11). |
 | Calidad | Los umbrales de rendimiento, disponibilidad, usabilidad y compatibilidad del Paso 2 (RNF-01 a RNF-07). [supuesto] Compatibilidad con las dos últimas versiones de Chrome, Firefox, Edge y Safari, de escritorio y móviles. |
 | Servicios externos | Cobros y reembolsos por una pasarela de pagos (RI-01); contenido multimedia (RI-03) y correo transaccional (RI-04) mediante servicios externos. |
