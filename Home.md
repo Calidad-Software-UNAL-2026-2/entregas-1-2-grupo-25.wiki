@@ -29,8 +29,8 @@ Registren aquí el reparto antes de empezar.
 | 3 | Mapa de procesos (clave) | `docs/mapa-procesos.md` (generado por Actions) | ⬜ |
 | 4 | Declaración de alcance, EDT y entregables | [[04b-Declaracion-Alcance]] | ⬜ |
 | 4 | Modelo de ciclo de vida | [[04c-Modelo-Ciclo-Vida]] | ⬜ |
-| 5 | Introducción y tailoring de gestión de riesgos | [[05a-Intro-Gestion-Riesgos]] | ⬜ |
-| 5 | Registro de riesgos | Pestaña Issues + vista "Registro de Riesgos" del Project | ⬜ |
+| 5 | Introducción y tailoring de gestión de riesgos | [[05a-Intro-Gestion-Riesgos]] | ✅ |
+| 5 | Registro de riesgos | Pestaña Issues + vista "Registro de Riesgos" del Project | ✅ |
 | 6 | Introducción, tailoring y estimación (FPA + Planning Poker) | [[06a-Intro-Estimacion]] | ⬜ |
 | 6 | Cronograma (hitos, PERT, ruta crítica) | Milestones + Issues + vista "Roadmap" del Project | ✅ |
 | 6 | Presupuesto y curva S | [[06b-Presupuesto-Curva-S]] | ✅ |
@@ -55,8 +55,8 @@ La Entrega 2 se trabaja en este mismo repositorio, en esta wiki y en el mismo Pr
 
 | Paso | Contenido | Dónde vive | Estado |
 |---|---|---|---|
-| 1 | Selección de características de producto | [[E2-01a-Seleccion-Caracteristicas]] | ⬜ |
-| 1 | Características y medidas de producto | Issues `[CAR-XX]` y `[MED-XX]` + vista "Plan de Medición" del Project | ⬜ |
+| 1 | Selección de características de producto | [[E2-01a-Seleccion-Caracteristicas]] | ✅ |
+| 1 | Características y medidas de producto | Issues `[CAR-XX]` y `[MED-XX]` + vista "Plan de Medición" del Project | ✅ |
 | 2 | Escenarios, selección de características y medidas de calidad en uso | [[E2-02a-Calidad-En-Uso]] | ⬜ |
 | 3 | KPI de cada proceso crítico | Páginas `E2-03b-KPI-<Proceso>`, ... (molde: [[E2-03a-Molde-KPI-Proceso]]) | ⬜ |
 | 4 | Un ciclo PDCA | [[E2-04a-Ciclo-PDCA]] | ⬜ |
