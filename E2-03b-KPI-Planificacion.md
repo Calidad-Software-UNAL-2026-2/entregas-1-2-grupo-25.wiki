@@ -1,6 +1,4 @@
-# Entrega 2 · Paso 3a — Molde de KPI de proceso crítico
-
-> **Tipo de documento:** plantilla. **No se modifica esta página**: se deja intacta como referencia. Por cada proceso crítico de la Entrega 1 (Paso 7, páginas `07c-Proceso-<Nombre>`, `07d-...`), cree una página nueva (Wiki → New Page) con el nombre `E2-03b-KPI-<Proceso>` (luego `E2-03c-KPI-<Proceso>`, y así sucesivamente), copie en ella el contenido de este molde, complételo para ese proceso y enlácela desde la sección **Entrega 2** de `_Sidebar.md`.
+# Entrega 2 · Paso 3 — KPI del proceso de planificación del proyecto
 
 ---
 
