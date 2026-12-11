@@ -14,7 +14,7 @@ Analizar el proceso de planificación del proyecto con el propósito de controla
 
 | # | Pregunta | Origen |
 |---|---|---|
-| P1 | ¿Qué proporción de los paquetes de trabajo tiene una planificación completa que contempla las actividades necesarias y sus dependencias? | [#107 RSG-08](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-25/issues/107): subestimación del esfuerzo por omisión de integración, pruebas y corrección. RSG-07: falta de coordinación de las fechas de recepción y revisión de contenidos. |
+| P1 | ¿Qué proporción de los paquetes de trabajo tiene una planificación completa que contempla las actividades necesarias y sus dependencias? | [RSG-08](https://github.com/Calidad-Software-UNAL-2026-2/entregas-1-2-grupo-25/issues/107): subestimación del esfuerzo por omisión de integración, pruebas y corrección. RSG-07: falta de coordinación de las fechas de recepción y revisión de contenidos. |
 | P2 | ¿Qué proporción de las asignaciones de trabajo es compatible con la disponibilidad de los integrantes y contempla apoyo cuando existen dependencias importantes? | RSG-05: ausencia temporal de un integrante que retrase tareas dependientes. RSG-08: necesidad de contrastar las estimaciones con la capacidad disponible. |
 | P3 | ¿Qué proporción de los cambios de alcance incorporados cuenta con una evaluación de impacto y una decisión documentada anterior a su incorporación? | RSG-04: incorporación de cambios no evaluados que amplíen el trabajo comprometido. |
 
