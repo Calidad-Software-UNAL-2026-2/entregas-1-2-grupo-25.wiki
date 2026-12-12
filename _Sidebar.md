@@ -36,7 +36,7 @@
 - Paso 3:
   - [[E2-03a-Molde-KPI-Proceso]]
   - [[KPI de planificación del proyecto|E2-03b-KPI-Planificacion]]
-  - [[KPI de Diseño del proyecto|E2-03c-KPI-Integracion]] 
+  - [[KPI de Diseño del proyecto|E2-03c-KPI-Diseño]] 
   - [[KPI de integración del proyecto|E2-03d-KPI-Integracion]] 
   - _(agregar aquí cada proceso: E2-03b-KPI-Nombre, E2-03c-KPI-Nombre, ...)_
 - Paso 4: [[E2-04a-Ciclo-PDCA]]
