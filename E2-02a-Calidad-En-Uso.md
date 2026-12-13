@@ -85,7 +85,7 @@ $$
 
 - **Objetivo GQM:** Analizar el entorno de aprendizaje y evaluación (`MOD-03` y `MOD-05`) con el propósito de evaluarlo con respecto a la eficiencia, desde el punto de vista del estudiante, en el contexto de las pruebas piloto de TechEdu.
 - **Medida de referencia (ISO/IEC 25022:2016):** `Ey-1-G` — *Task time* (apartado 8.3, tabla 2).
-- **Escenario y periodo aplicable:** `ESC-02` en **Periodo A — Pruebas piloto controladas** ($15$ estudiantes piloto). *(Nota: esta métrica de cronometraje controlado aplica únicamente a las pruebas piloto con observación directa sobre una misma lección y prueba de $5$ preguntas; en la beta no se mezcla con navegación libre de duración variable).*
+- **Escenario y periodo aplicable:** `ESC-02` en **Periodo A — Pruebas piloto controladas** ($15$ estudiantes piloto). *(Nota: esta métrica de cronometraje controlado aplica únicamente a las pruebas piloto con observación directa sobre una misma lección y prueba de 5 preguntas; en la beta no se mezcla con navegación libre de duración variable).*
 - **Pregunta:** ¿Cuánto tiempo efectivo de interacción requiere un estudiante para localizar una lección, reproducirla completa a velocidad normal, desplazarse hacia la evaluación corta de diagnóstico, responderla y revisar su avance actualizado?
 - **Métrica y definición operativa:**
 
