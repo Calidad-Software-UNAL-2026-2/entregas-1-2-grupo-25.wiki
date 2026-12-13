@@ -4,11 +4,11 @@
 
 - **Proceso:** 6.4.8 Integración.
 - **Caracterización en la Entrega 1:** [[07e-Proceso-Integración]].
-- **Por qué fue crítico:** según la selección registrada en [[07a-Aplicacion-Normativa]], ACT-14, ACT-22, ACT-30 y ACT-31 son actividades con holgura cero. Los fallos de integración pueden generar retrabajo y desplazar las actividades dependientes, comprometiendo la entrega de la beta en seis meses. El proceso se relaciona con RSG-01, por incompatibilidades entre módulos, y RSG-02, por el procesamiento incorrecto de las confirmaciones de pago. La integración del módulo de compras y pagos concentra una incertidumbre elevada en las estimaciones del Paso 6.
+- **Por qué fue crítico:** según la selección registrada en [[07a-Aplicacion-Normativa]], ACT-14, ACT-22, ACT-30 y ACT-31 son actividades con holgura cero. Los fallos de integración pueden generar retrabajo y desplazar las actividades dependientes, comprometiendo la entrega de la beta en 36 semanas. El proceso se relaciona con RSG-01, por incompatibilidades entre módulos, y RSG-02, por el procesamiento incorrecto de las confirmaciones de pago. La integración del módulo de compras y pagos concentra una incertidumbre elevada en las estimaciones del Paso 6.
 
 ## 2. Objetivo GQM
 
-Analizar el proceso de integración con el propósito de controlarlo y mejorarlo con respecto a su capacidad para integrar los módulos sin fallos al primer intento, reducir el retrabajo y cumplir las fechas previstas, desde el punto de vista del responsable de integración, en el contexto del proyecto TechEdu, desarrollado por cinco integrantes mediante tres incrementos y con una beta comprometida en seis meses.
+Analizar el proceso de integración con el propósito de controlarlo y mejorarlo con respecto a su capacidad para integrar los módulos sin fallos al primer intento, reducir el retrabajo y cumplir las fechas previstas, desde el punto de vista del responsable de integración, en el contexto del proyecto TechEdu, desarrollado por cinco integrantes mediante tres incrementos y con una beta propuesta en 36 semanas.
 
 ## 3. Preguntas
 
