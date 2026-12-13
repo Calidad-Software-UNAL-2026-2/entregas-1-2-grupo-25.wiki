@@ -4,7 +4,7 @@
 
 - **Proceso:** 6.3.1 Planificación del proyecto.
 - **Caracterización en la Entrega 1:** [[07c-Proceso-Planificación]].
-- **Por qué fue crítico:** según la selección registrada en [[07a-Aplicacion-Normativa]], la planificación se relaciona con RSG-04, RSG-05, RSG-07 y RSG-08. Las estimaciones, la asignación de recursos y las dependencias que establece sustentan el cronograma PERT y la ruta crítica. Una planificación incompleta puede incorporar trabajo no evaluado, sobrecargar al equipo o reducir el tiempo disponible para integración, pruebas y correcciones antes de entregar la beta en seis meses.
+- **Por qué fue crítico:** según la selección registrada en [[07a-Aplicacion-Normativa]], la planificación se relaciona con RSG-04, RSG-05, RSG-07 y RSG-08. Las estimaciones, la asignación de recursos y las dependencias que establece sustentan el cronograma PERT y la ruta crítica. Una planificación incompleta puede incorporar trabajo no evaluado, sobrecargar al equipo o reducir el tiempo disponible para integración, pruebas y correcciones antes de entregar la beta en el plazo establecido.
 
 ## 2. Objetivo GQM
 
