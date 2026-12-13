@@ -8,7 +8,7 @@
 
 ## 2. Objetivo GQM
 
-Analizar el proceso de planificación del proyecto con el propósito de controlarlo con respecto a la cobertura del trabajo necesario, la viabilidad de las asignaciones y la evaluación de cambios de alcance, desde el punto de vista del líder del proyecto, en el contexto de TechEdu, desarrollado por cinco integrantes mediante tres incrementos y con una beta comprometida en seis meses.
+Analizar el proceso de planificación del proyecto con el propósito de controlarlo con respecto a la cobertura del trabajo necesario, la viabilidad de las asignaciones y la evaluación de cambios de alcance, desde el punto de vista del líder del proyecto, en el contexto de TechEdu, desarrollado por cinco integrantes mediante tres incrementos y con una beta propuesta en 36 semanas.
 
 ## 3. Preguntas
 
