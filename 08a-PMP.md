@@ -1,18 +1,14 @@
 # TechEdu: Plan de Gestión del Proyecto (PMP)
 
-_Revisado por el equipo y validado para la entrega. 13/12/2026 8:50 p.m._
-
-
 ## Portada
 
 | Campo | Valor |
 | ----- | ----- |
 | Proyecto | TechEdu: plataforma de cursos técnicos en línea, versión beta |
 | Documento | Plan de Gestión del Proyecto (PMP) |
-| Versión | 1.0 |
+| Versión | 2.0 |
 | Organización emisora | Consultora Grupo 25, Calidad de Software, UNAL 2026-2 |
-| Fecha de esta versión | 2026-12-13 |
-| Norma de referencia | ISO/IEC/IEEE 16326:2009, cláusula 5 y figura 1 (estructura del plan de gestión del proyecto) |
+| Normas de referencia | ISO/IEC/IEEE 16326:2009, cláusula 5 y figura 1 (estructura del plan); ISO/IEC 25010:2011, ISO/IEC 25023:2016 e ISO/IEC 25022:2016 (plan de calidad de la Entrega 2) |
 | Documento asociado | Contrato de desarrollo de software ([[08b-Contrato]]) |
 
 ## Firmas
@@ -21,17 +17,16 @@ Cada parte firma con su nombre y la fecha cuando aprueba el plan. Una firma vac�
 
 | Rol | Nombre | Qué hace con el plan | Firma y fecha |
 | --- | ------ | -------------------- | ------------- |
-| Equipo de la consultora | Consultora Grupo 25 | Elabora el plan a partir de los Pasos 1 a 7 | |
+| Equipo de la consultora | Consultora Grupo 25 | Elabora el plan a partir de los Pasos 1 a 7 y del plan de calidad de la Entrega 2 | |
 | Director del proyecto | Jerson Pemberthy Castaño | Mantiene el plan durante la ejecución (sección 1.2) | |
 | Representante del cliente (TechEdu) | El que designe el cliente al firmar el contrato | Aprueba el plan como Anexo 3 del contrato | |
 
 ## Historial de cambios
 
-| Versión | Fecha | Secciones | Qué cambió y por qué |
-| ------- | ----- | --------- | -------------------- |
-| 0.1 | 2026-12-11 | Todas | Primera consolidación de los Pasos 1 a 7 en la estructura de la ISO/IEC/IEEE 16326:2009, con plazo de 36 semanas y contrato a precio fijo. Borrador interno, no publicado |
-| 0.2 | 2026-12-12 | Todas | Reestructuración según la retroalimentación del monitor y las guías de revisión del grupo: cada sección explica adaptación, método, resultado e implicaciones; contrato de **costo más honorario fijo**; conciliación de esfuerzo y costo (anexo A); calendario explícito (1.1.4); control por valor ganado (6.3 y 6.4); medición de disponibilidad (4.5); registros de seguimiento (8.1). Revisión independiente con 51 hallazgos, corregidos. Borrador interno |
-| 1.0 | 2026-12-13 | Todas | Se tomaron las decisiones que la versión 0.2 dejaba abiertas (anexo B, tabla B.1): RSG-09 y RSG-10 entran a la línea base; la tarifa de 40.000 COP/h es tarifa reconocible todo incluido; nadie registra más de 40 h por semana; ACT-18 tiene responsable; la auditoría de accesibilidad va dentro de ACT-34; la garantía y el monitoreo los paga la consultora con su honorario. Versión de la oferta |
+| Versión | Fecha | Secciones que cambiaron | Por qué |
+| ------- | ----- | ----------------------- | ------- |
+| 1.0 | 2026-12-13 | Versión inicial | Entrega 1. Reúne los Pasos 1 a 7 en la estructura de la ISO/IEC/IEEE 16326:2009, con un plazo de 36 semanas y un contrato de costo más honorario fijo. El equipo la revisó y la validó el 13 de diciembre de 2026 |
+| 2.0 | 2026-12-14 | Portada, prefacio, 2, 3, 4.2, 4.4, 6.1, 6.5, 8.1, 8.6, 8.7, 8.8, 8.9 y anexo B | Entrega 2. Se incorpora el plan de calidad: las medidas de calidad de producto y de calidad en uso, los KPI de los tres procesos críticos, el ciclo PDCA y las prácticas de mejora continua. La sección 4.2 deja de ser una brecha, la 8.7 describe el procedimiento de medición del retrabajo que pidió el PDCA, y las pruebas de pagos y la revisión cruzada adoptan lo que el PDCA estandarizó |
 
 ## Prefacio
 
@@ -41,7 +36,9 @@ Cada parte firma con su nombre y la fecha cuando aprueba el plan. Una firma vac�
 
 **A quién va dirigido.** Al **cliente** (TechEdu), que necesita saber qué recibe, cuánto puede costar y cómo acepta; al **equipo de la consultora**, que lo usa como guía de trabajo; y al **docente y el monitor**, que hacen de alta gerencia de la consultora.
 
-**Cómo leerlo.** Las secciones 1 a 9 siguen la figura 1 de la ISO/IEC/IEEE 16326:2009. Cada sección explica cuatro cosas: cómo se adaptó la norma al proyecto, con qué método se obtuvo el contenido, qué resultado hay y qué implica para el resto del plan, con enlaces al detalle en la wiki. Cada elemento lleva uno de los estados definidos en la sección 3: _resultado de la planificación_, _planificado para ejecución_, _no documentado_ o _no aplica_. El anexo B reúne las decisiones que este plan tomó sobre los Pasos 1 a 7 y las brechas que el proyecto todavía no cubre.
+**Versión 2.0.** En la Entrega 2 el equipo construyó un plan de calidad: seleccionó características de calidad de producto (ISO/IEC 25010:2011) con sus medidas (ISO/IEC 25023:2016), definió escenarios y medidas de calidad en uso (ISO/IEC 25022:2016), diseñó tres KPI por cada proceso crítico, simuló un ciclo PDCA y eligió tres prácticas de mejora continua. Esta versión los incorpora al plan: la mejora de procesos queda en la sección 4.2 y la medición, en la 8.7. El resto del plan de la versión 1.0 no cambia.
+
+**Cómo leerlo.** Las secciones 1 a 9 siguen la figura 1 de la ISO/IEC/IEEE 16326:2009. Cada sección explica cuatro cosas: cómo se adaptó la norma al proyecto, con qué método se obtuvo el contenido, qué resultado hay y qué implica para el resto del plan, con enlaces al detalle en la wiki. Cada elemento lleva uno de los estados definidos en la sección 3: _resultado de la planificación_, _planificado para ejecución_, _pendiente de decisión_, _simulado_, _no documentado_ o _no aplica_. El anexo B reúne las decisiones que este plan tomó sobre los Pasos 1 a 7 y las brechas que el proyecto todavía no cubre.
 
 ### Contenido
 
@@ -99,8 +96,14 @@ Cada parte firma con su nombre y la fecha cuando aprueba el plan. Una firma vac�
 | 28 | Categorías de decisiones | 8.2 |
 | 29 | Registro de riesgos | 8.3 |
 | 30 | Comunicaciones | 8.5.2 |
-| 31 | Medidas de la Entrega 1 | 8.7 |
+| 31 | Medidas de gestión del proyecto | 8.7 |
 | 32 | Revisiones y auditorías | 8.8 |
+| 33 | KPI de los procesos críticos | 4.2 |
+| 34 | Prácticas de mejora continua | 4.2 |
+| 35 | Cambios que el ciclo PDCA estandarizó | 4.2 |
+| 36 | Medidas de calidad de producto | 8.7 |
+| 37 | Medidas de calidad en uso | 8.7 |
+| 33 a 37 | Las tablas que agregó la versión 2.0 se numeraron al final para no cambiar la numeración de la versión 1.0 | — |
 | A.1 a A.3 | Conciliación de esfuerzo, costo por paquete y tabla por actividad | Anexo A |
 | B.1 y B.2 | Decisiones de este plan y brechas declaradas | Anexo B |
 
@@ -282,6 +285,11 @@ Los riesgos que justifican la elección son RSG-01 (integración entre módulos)
 | WCAG, pautas de accesibilidad | Versión 2.1, W3C, 2018 | Accesibilidad (RNF-06) |
 | Ley 1581 de 2012 (Colombia) | 2012 | Tratamiento de datos personales |
 | Ley 23 de 1982 (Colombia); su artículo 183 fue modificado por el artículo 181 de la Ley 1955 de 2019 | 1982 y 2019 | Cesión de derechos patrimoniales sobre el software |
+| ISO/IEC 25010, modelos de calidad de sistemas y software | Edición 2011 | Características de calidad de producto y de calidad en uso (Entrega 2) |
+| ISO/IEC 25023, medición de la calidad de producto | Edición 2016 | Medidas MED-01 a MED-08 (sección 8.7) |
+| ISO/IEC 25022, medición de la calidad en uso | Edición 2016 | Medidas CU-01 a CU-04 (sección 8.7) |
+| *Mejora del Proceso de Software* | Diapositivas del curso | GQM, revisión por pares, medición con línea base, retrospectiva y PDCA (sección 4.2) |
+| Páginas E2 de la wiki, issues `[CAR-XX]` y `[MED-XX]` y vista *Plan de Medición* del Project | Historial del repositorio a la fecha de esta versión | Detalle del plan de calidad |
 | PCI DSS y cuestionarios de autoevaluación (SAQ) | PCI Security Standards Council, versión 4.0.1 | Seguridad del flujo de pagos (RNF-12 a RNF-15) |
 | Páginas de la wiki 01 a 07, issues y vistas del Project | Historial del repositorio a la fecha de esta versión | Detalle de cada sección |
 | Hoja `Paso6_Estimacion_Cronograma_Presupuesto.xlsx` | Wiki, versión vigente a la fecha de esta versión | Fuente de las cifras de esfuerzo, cronograma y costo; recalculada para el anexo A |
@@ -322,6 +330,13 @@ Los riesgos que justifican la elección son RSG-01 (integración entre módulos)
 | ACT, MOD, RF, RNF, RI | Actividad del cronograma, módulo, requisito funcional, requisito no funcional y requisito de interfaz, registrados como issues |
 | N, NI, RSG | Necesidad de negocio, necesidad de los interesados y riesgo del registro |
 | FTE | Fracción de jornada completa dedicada a una actividad |
+| CAR, MED | Característica de calidad de producto y medida de calidad de producto, registradas como issues |
+| ESC, CU | Escenario de uso y medida de calidad en uso (E2-02a) |
+| KPI | Indicador de desempeño de un proceso: mide cómo trabaja el equipo, no el producto |
+| GQM | Objetivo, pregunta y métrica: método para derivar los KPI de un objetivo |
+| Meta y umbral de alerta | Valor que se espera de un KPI y valor a partir del cual se abre un ciclo PDCA |
+| Retrabajo | Horas dedicadas a corregir un diseño ya presentado a revisión, o a diagnosticar y corregir una anomalía de integración, más las comprobaciones que hay que repetir, según los criterios de E2-03c (diseño) y E2-03d (integración) |
+| PDCA | Ciclo planificar, hacer, verificar y actuar que se abre cuando un KPI cruza su umbral |
 | Horas productivas y horas pagadas | Horas de trabajo efectivo en actividades y horas de jornada que se pagan; en el Paso 6, una persona-día son 8 h pagadas |
 | SUS, WCAG, 2FA | Cuestionario de usabilidad de 0 a 100; pautas de accesibilidad; autenticación de dos factores |
 | FPA, PERT | Análisis de puntos de función; estimación con tiempos optimista, más probable y pesimista |
@@ -333,7 +348,8 @@ Los riesgos que justifican la elección son RSG-01 (integración entre módulos)
 | ------ | ----------- | ------- |
 | Resultado de la planificación | Existe, se puede consultar y se obtuvo en los Pasos 1 a 7 o en este plan | El cronograma nivelado del Paso 6 |
 | Planificado para ejecución | Está definido cómo se hará, pero todavía no se ha hecho porque el proyecto no ha empezado | El registro de horas por actividad |
-| Pendiente de decisión | Hay alternativas y falta que el grupo o el cliente elija | Ninguno en la versión 1.0: las decisiones que la versión 0.2 dejaba abiertas se tomaron (anexo B, tabla B.1) |
+| Pendiente de decisión | Hay alternativas y falta que el grupo o el cliente elija | Ninguno: las decisiones que quedaban abiertas se tomaron y están en la tabla B.1 |
+| Simulado | Se ejecutó con datos ficticios para probar un procedimiento antes de la ejecución real | El ciclo PDCA de la Entrega 2 |
 | No documentado | El proyecto lo necesita y no hay contenido que lo cubra | La capacitación formal del personal |
 | No aplica | No corresponde al proyecto, con su justificación | La gestión de subcontratistas de desarrollo |
 
@@ -381,7 +397,53 @@ Los tres procesos críticos (6.3.1 Planificación del proyecto, 6.4.5 Definició
 
 ### 4.2 Plan de mejora de procesos
 
-**Adaptación.** La norma pide definir cómo se evalúan los procesos y cómo se implementan las mejoras. **Método.** Se revisó lo que el proyecto ya tiene. **Resultado.** En esta versión el proyecto solo tiene una práctica mínima: los controles de avance de cada incremento registran lecciones aprendidas (6.2.6 Gestión del conocimiento), y el diseño del incremento siguiente las usa como entrada. No hay evaluación periódica de procesos. _Estado: no documentado._ **Implicaciones.** La Entrega 2 tiene borradores de indicadores para los procesos críticos, un ciclo PDCA y prácticas de mejora continua, pero ninguno está aprobado. La versión 2.0 de este plan, en la Entrega 2, incorporará aquí los que el grupo apruebe. Hasta entonces, esta sección es una brecha declarada (anexo B, tabla B.2).
+**Adaptación.** La norma pide definir cómo se evalúan los procesos del proyecto y cómo se implementan las mejoras. En TechEdu se evalúan los tres procesos críticos que seleccionó [[07a-Aplicacion-Normativa]]: 6.3.1 Planificación del proyecto, 6.4.5 Definición del diseño y 6.4.8 Integración. Cada proceso tiene tres KPI; cada KPI tiene una meta y un umbral de alerta que abre un ciclo PDCA, y hay prácticas que mejoran los procesos en pasos pequeños.
+
+**Método.** Los KPI se derivaron con GQM a partir de los riesgos y de la ruta crítica de cada proceso ([[E2-03b-KPI-Planificacion]], [[E2-03c-KPI-Diseño]] y [[E2-03d-KPI-Integracion]]). El ciclo PDCA se simuló sobre la integración del módulo de pagos ([[E2-04a-Ciclo-PDCA]]), y las prácticas se eligieron porque cada una impacta al menos un KPI ([[E2-05a-Practicas-Mejora-Continua]]). Las metas y los umbrales son criterios del equipo para TechEdu: no vienen de mediciones reales ni de las normas.
+
+**Resultado.**
+
+**Tabla 33. KPI de los procesos críticos.** Los responsables corresponden al punto de vista de cada objetivo GQM. La fórmula, los criterios de conteo y las reglas de interpretación están en la página de cada KPI.
+
+| Proceso | KPI | Meta | Umbral de alerta | Cuándo se mide | Responsable |
+| ------- | --- | ---- | ---------------- | -------------- | ----------- |
+| 6.3.1 Planificación | KPI-1. Cobertura de planificación de los paquetes de trabajo | 100 % | Menos de 100 % | Antes de la línea base y al revisar la planificación de cada incremento (ACT-09, ACT-17 y ACT-24) | I1; en ACT-17 lo calcula I4, que ejecuta ese control |
+| 6.3.1 Planificación | KPI-2. Asignaciones compatibles con la capacidad y la continuidad del equipo | 100 % | Menos de 100 % | Antes de cada incremento y cuando cambia la disponibilidad de un integrante | I1 |
+| 6.3.1 Planificación | KPI-3. Cambios incorporados con evaluación previa de impacto | 100 % | Menos de 100 % | En cada cambio de alcance y al cierre de cada incremento | I1 |
+| 6.4.5 Diseño | KPI-1. Proporción de esfuerzo de retrabajo de diseño | 10 % o menos | Más de 20 % | Por sesión de trabajo; se revisa en los controles de avance y al cierre de cada actividad de diseño | I3 |
+| 6.4.5 Diseño | KPI-2. Detección temprana de fallos de diseño | 90 % o más | Menos de 80 % | En las revisiones de diseño, y se actualiza al cierre de la integración de cada incremento | I3 |
+| 6.4.5 Diseño | KPI-3. Retraso máximo de las actividades críticas de diseño (ACT-04, ACT-10, ACT-16 y ACT-25) | 0 días | Más de 0 días | En los controles de avance y en la fecha comprometida de cada actividad | I3 |
+| 6.4.8 Integración | KPI-1. Integraciones correctas al primer intento | 90 % o más | Menos de 80 % | Al terminar el primer intento de cada unidad de integración | I3 |
+| 6.4.8 Integración | KPI-2. Proporción de esfuerzo de retrabajo de integración | 10 % o menos | Más de 20 % | Registro por sesión, revisión semanal y consolidación al cierre de cada actividad de integración (sección 8.7) | I3 |
+| 6.4.8 Integración | KPI-3. Retraso máximo de las actividades de integración (ACT-14, ACT-22, ACT-30 y ACT-31) | 0 días | Más de 0 días | Cada semana mientras haya integración en curso | I3 |
+
+**Cómo se usan los KPI.** Un valor entre la meta y el umbral pasa a seguimiento en la reunión semanal. Un valor que cruza el umbral abre un ciclo PDCA: el responsable del KPI lo registra en un issue, el equipo analiza la causa con un diagrama de Ishikawa y cinco porqués, prueba un plan de acción a pequeña escala, verifica el KPI y estandariza lo que funcionó. El director decide si el ciclo afecta el cronograma o el costo y, si es así, aplica las secciones 6.3 y 6.4. Los KPI se calculan con los registros que el equipo ya genera (sección 8.1) y miden el proceso, no a las personas. Los retrasos tienen dos niveles: el KPI-3 de diseño y de integración se alerta con cualquier día de retraso, para analizar la causa dentro del proceso, y el umbral del proyecto de la tabla 26 (cinco días en la ruta crítica) obliga a tomar acciones sobre el cronograma.
+
+**Ciclo PDCA simulado.** Para probar el mecanismo, el equipo simuló un ciclo en la integración de pagos (ACT-30, semana 26). El KPI-2 de integración llegó a 28,3 % (17 de 60 horas-persona fueron retrabajo), por encima del umbral del 20 %. La causa raíz fue que el diseño de la interfaz de pagos no resolvía las confirmaciones repetidas, demoradas y fuera de orden que el proceso de integración ya identificaba. Con el plan de acción, la medición de la semana 27 bajó a 9,1 % y cumplió la meta; el acumulado de las dos semanas quedó en 19,1 %. Los datos son ficticios: el ciclo demuestra cómo funciona el procedimiento, no es un resultado del proyecto. _Estado: simulado._
+
+**Tabla 34. Prácticas de mejora continua**
+
+| Práctica | Tipo | Cómo se aplica | KPI que impacta |
+| -------- | ---- | -------------- | --------------- |
+| PR-1. Revisión cruzada con lista de verificación | Técnica | Antes de cerrar ACT-04, ACT-10, ACT-16 y ACT-25, un integrante distinto del autor revisa el diseño o la ficha de interfaz con una lista de verificación que incluye los seis casos de error de la pasarela (sección 8.6). En ACT-30 revisan dos integrantes distintos del autor | Diseño KPI-1 y KPI-2; integración KPI-1 |
+| PR-2. Registro del retrabajo por categoría y revisión de los KPI | Gestión | Cada integrante registra sus horas como trabajo previsto o retrabajo, y los KPI se revisan en la reunión semanal y en los controles de avance (sección 8.7) | Diseño KPI-1 y KPI-3; integración KPI-2 y KPI-3 |
+| PR-3. Retrospectiva de cierre de incremento y revisión de la planificación del siguiente | Gestión | En cada control de avance (ACT-09, ACT-17, ACT-24 y ACT-35) el equipo revisa los KPI, acuerda de una a tres acciones con responsable y fecha, y reestima el trabajo restante con las horas reales | Planificación KPI-1, KPI-2 y KPI-3 |
+
+Las tres prácticas no agregan horas al presupuesto. La revisión de pares (PR-1) y el cálculo de los KPI caben en la parte de la jornada que no es trabajo directo, que el factor de utilización del Paso 6 ya descuenta para reuniones y revisiones de pares. El registro por categoría (PR-2) es una columna más del registro de horas. La retrospectiva (PR-3) ocupa la reunión semanal de la semana de cada control de avance, en la que participa todo el equipo.
+
+**Tabla 35. Cambios que el ciclo PDCA estandarizó.** El equipo decidió aplicarlos desde la planificación, sin esperar a que el problema ocurra en la ejecución.
+
+| Cambio | Dónde queda en este plan |
+| ------ | ------------------------ |
+| El diseño de la interfaz de pagos (ACT-04 y ACT-25) define cómo tratar una confirmación repetida, demorada o fuera de orden | Secciones 8.6 (lista de verificación del diseño) y 8.9. Las pruebas de esos casos son la obligación P5 del contrato; este plan les agrega el formato no previsto y la expiración |
+| La lista de verificación de integración exige que cada caso de error tenga una prueba asignada antes de iniciar cada unidad | Secciones 8.6 y 8.9 |
+| RI-01 incluye los escenarios de error: confirmación repetida, demorada y fuera de orden, rechazo, formato no previsto y expiración | Se incorporan al refinar los requisitos en ACT-01. Como agregan trabajo de diseño y de pruebas, se evalúan con el procedimiento de la sección 6.2 antes de aprobar la línea base, igual que en el ciclo simulado (sección 6.1) |
+| El retrabajo se registra por categoría desde el inicio de cada actividad; se consolida cada semana en integración y en cada control de avance en diseño, y se informa en la reunión semanal | Sección 8.7 |
+| La colección de pruebas de cada unidad de integración la revisa un integrante distinto del autor | Sección 8.6 (PR-1) |
+
+_Estado: resultado de la planificación para los KPI y las prácticas; planificado para ejecución para la medición y para aplicar los cambios de la tabla 35; simulado para el ciclo PDCA._
+
+**Implicaciones.** Los KPI necesitan que cada hora se registre con su actividad y su categoría (sección 8.1). Un ciclo PDCA que afecte el cronograma o el costo se trata con las reglas de las secciones 6.3 y 6.4. Si un ciclo corresponde a un riesgo materializado, su costo se paga con la bolsa de contingencia, con autorización del cliente (sección 6.4), como cualquier otro riesgo.
 
 ### 4.3 Plan de infraestructura
 
@@ -415,7 +477,8 @@ El responsable de infraestructura (I5) prepara y mantiene los entornos. La consu
 | Pruebas | Unitarias, de integración, de rendimiento y carga (RNF-01, RNF-02, RNF-10), de accesibilidad (WCAG 2.1 AA), de compatibilidad por matriz de navegadores, de seguridad y auditoría externa | Planificado para ejecución |
 | Estimación y cronograma | Puntos de función (346,5 FP), Planning Poker (216 puntos), PERT, ruta crítica y nivelación ([[06a-Intro-Estimacion]]) | Resultado de la planificación, comprobado: hoja del Paso 6 recalculada (anexo A) |
 | Control de costos | Valor ganado con la curva S como valor planificado (sección 6.4) | Planificado para ejecución |
-| Registro de horas | Registro por integrante y por actividad ACT (sección 8.1) | Planificado para ejecución: el formato no existe |
+| Registro de horas | Registro por integrante, por actividad ACT y por categoría (trabajo previsto o retrabajo) (sección 8.1) | Planificado para ejecución: I1 crea el formato en la semana 1 |
+| Medición de calidad y de procesos | GQM; medidas de ISO/IEC 25023:2016 y 25022:2016; KPI con meta y umbral; Ishikawa y cinco porqués en los ciclos PDCA; vista *Plan de Medición* del Project para las medidas de producto | Resultado de la planificación, comprobado: los issues CAR y MED y la vista existen |
 | Documentación | Wiki en Markdown y diagramas | Resultado de la planificación, comprobado |
 
 ### 4.5 Plan de aceptación del producto
@@ -698,7 +761,7 @@ _Estado: planificado para ejecución._ Cada proveedor se elige y cotiza antes de
 
 ### 6.1 Plan de gestión de requisitos
 
-**Adaptación y método.** Se usa la trazabilidad del Paso 4 y el momento de aprobación que fija ACT-01. **Resultado.** Los requisitos se gestionan como issues de GitHub, agrupados bajo su módulo en la vista Registro de Requisitos, con trazabilidad hacia las necesidades (N y NI) y hacia el paquete de la EDT que los implementa ([[04b-Declaracion-Alcance]], sección 4.5.2). Durante la Etapa 0 los requisitos de la oferta (Anexo 1) se refinan con el cliente y se aprueba la línea base (ACT-01, hito H1). El acta de aprobación de H1 identifica la versión etiquetada que reemplaza al Anexo 1. Un refinamiento que cambie el tamaño del trabajo, y cualquier cambio posterior a la línea base, sigue la sección 6.2. Responsable: I1, con I2 e I3 en ACT-01. **Implicaciones.** Desde la semana 2, todo cambio de tamaño pasa por la sección 6.2 y puede mover el costo estimado.
+**Adaptación y método.** Se usa la trazabilidad del Paso 4 y el momento de aprobación que fija ACT-01. **Resultado.** Los requisitos se gestionan como issues de GitHub, agrupados bajo su módulo en la vista Registro de Requisitos, con trazabilidad hacia las necesidades (N y NI) y hacia el paquete de la EDT que los implementa ([[04b-Declaracion-Alcance]], sección 4.5.2). Durante la Etapa 0 los requisitos de la oferta (Anexo 1) se refinan con el cliente y se aprueba la línea base (ACT-01, hito H1). En ese refinamiento, RI-01 incorpora los escenarios de error de la pasarela que estandarizó el ciclo PDCA (tabla 35): confirmación repetida, demorada y fuera de orden, rechazo, formato no previsto y expiración. Como cambian el tamaño del trabajo, se evalúan con la sección 6.2 antes de aprobar la línea base. El acta de aprobación de H1 identifica la versión etiquetada que reemplaza al Anexo 1. Un refinamiento que cambie el tamaño del trabajo, y cualquier cambio posterior a la línea base, sigue la sección 6.2. Responsable: I1, con I2 e I3 en ACT-01. **Implicaciones.** Desde la semana 2, todo cambio de tamaño pasa por la sección 6.2 y puede mover el costo estimado.
 
 ### 6.2 Plan de control de cambios de alcance
 
@@ -736,7 +799,7 @@ Con esos datos se calculan el CPI (EV/AC), el SPI (EV/PV) y el costo estimado pa
 
 ### 6.5 Plan de aseguramiento de la calidad
 
-**Adaptación.** Se usa el proceso 6.3.8 seleccionado en 03a, no 6.2.5 (tabla 12). **Resultado.** El aseguramiento de la calidad (6.3.8) revisa los entregables y sus registros contra los criterios de aceptación, documenta hallazgos y sigue su corrección. Cada incremento termina con su informe de verificación (6.4.9), y la rama 1.7 de la EDT verifica los requisitos de calidad transversales (ACT-08, ACT-34 y ACT-37). Los procesos críticos se ejecutan con la adaptación de [[07c-Proceso-Planificación]], [[07d-Proceso-Diseño]] y [[07e-Proceso-Integración]]. Responde I1 (paquete 1.7). El detalle de quién revisa y cómo se escalan las no conformidades está en la sección 8.6. **Implicaciones.** Las evidencias de calidad son las mismas que condicionan las actas y las cuotas del honorario.
+**Adaptación.** Se usa el proceso 6.3.8 seleccionado en 03a, no 6.2.5 (tabla 12). **Resultado.** El aseguramiento de la calidad (6.3.8) revisa los entregables y sus registros contra los criterios de aceptación, documenta hallazgos y sigue su corrección. Cada incremento termina con su informe de verificación (6.4.9), y la rama 1.7 de la EDT verifica los requisitos de calidad transversales (ACT-08, ACT-34 y ACT-37). Los procesos críticos se ejecutan con la adaptación de [[07c-Proceso-Planificación]], [[07d-Proceso-Diseño]] y [[07e-Proceso-Integración]] y se evalúan con los KPI de la sección 4.2. El plan de calidad de la Entrega 2 completa este aseguramiento: las medidas de calidad de producto y de calidad en uso (sección 8.7) dicen con qué datos se comprueba cada RNF, y la revisión cruzada con lista de verificación (sección 8.6) busca los fallos antes de que lleguen a la integración. Responde I1 (paquete 1.7). El detalle de quién revisa y cómo se escalan las no conformidades está en la sección 8.6. **Implicaciones.** Las evidencias de calidad son las mismas que condicionan las actas y las cuotas del honorario.
 
 ### 6.6 Plan de gestión de subcontratistas
 
@@ -758,14 +821,14 @@ Con esos datos se calculan el CPI (EV/AC), el SPI (EV/PV) y el costo estimado pa
 
 ### 8.1 Supervisión del proyecto y entorno de trabajo
 
-**Adaptación.** La norma pide cómo se supervisa el trabajo y qué normas tiene el entorno. **Método.** Se tomaron las prácticas que el equipo ya usa en GitHub y se agregaron los registros que exige el contrato de costo más honorario fijo. **Resultado.** El equipo trabaja de forma remota con GitHub como espacio compartido y estas normas: una reunión semanal de seguimiento; cada artefacto se trabaja en su issue o página y lo revisa un integrante distinto del autor antes de integrarlo; y los acuerdos de la reunión quedan escritos en la wiki. El director dedica 4 h por semana a la gestión continua ([[06b-Presupuesto-Curva-S]], sección 1.1.1). La tabla 27 define quién registra cada dato, con qué frecuencia, dónde queda y a quién se escala. _Estado: planificado para ejecución._ I1 crea en la semana 1 los tres formatos que exige el contrato, con estos campos mínimos: el **registro de horas** (fecha, integrante, actividad ACT, horas de jornada y descripción breve); el **informe de costos** (periodo, horas por integrante y actividad, facturas de prestadores, PV, EV, AC, CPI, SPI, EAC, bolsa usada y saldo del anticipo); y la **solicitud de cambio** (quién la pide, descripción, efecto en alcance, esfuerzo, cronograma, costo y riesgos, y decisión firmada). **Implicaciones.** Sin el registro de horas no hay soporte de costos ni factura.
+**Adaptación.** La norma pide cómo se supervisa el trabajo y qué normas tiene el entorno. **Método.** Se tomaron las prácticas que el equipo ya usa en GitHub y se agregaron los registros que exige el contrato de costo más honorario fijo. **Resultado.** El equipo trabaja de forma remota con GitHub como espacio compartido y estas normas: una reunión semanal de seguimiento de una hora, que dirige el director; cada artefacto se trabaja en su issue o página y lo revisa un integrante distinto del autor antes de integrarlo; y los acuerdos de la reunión quedan escritos en la wiki. La reunión semanal sigue siempre el mismo orden: avance de las actividades frente al Gantt, bloqueos, KPI de los procesos críticos que se midieron en la semana (sección 8.7), riesgos que cambiaron y acuerdos con responsable y fecha. Esa hora es parte de las 4 h semanales de gestión continua del director ([[06b-Presupuesto-Curva-S]], sección 1.1.1). La tabla 27 define quién registra cada dato, con qué frecuencia, dónde queda y a quién se escala. _Estado: planificado para ejecución._ I1 crea en la semana 1 los tres formatos que exige el contrato, con estos campos mínimos: el **registro de horas** (fecha, integrante, actividad ACT, horas de jornada, categoría «trabajo previsto» o «retrabajo», anomalía o fallo que originó el retrabajo y descripción breve); el **informe de costos** (periodo, horas por integrante y actividad, facturas de prestadores, PV, EV, AC, CPI, SPI, EAC, bolsa usada y saldo del anticipo); y la **solicitud de cambio** (quién la pide, descripción, efecto en alcance, esfuerzo, cronograma, costo y riesgos, y decisión firmada). **Implicaciones.** Sin el registro de horas no hay soporte de costos ni factura.
 
 **Tabla 27. Registros de seguimiento**
 
 | Registro | Quién registra | Frecuencia | Dónde queda la evidencia | Quién decide y a quién se escala |
 | -------- | -------------- | ---------- | ------------------------ | -------------------------------- |
 | Avance de actividades | Responsable de cada ACT | Semanal, antes de la reunión | Estado del issue `[ACT-XX]` y Roadmap del Project | El director; si se cruza un umbral de la tabla 26, el cliente |
-| Horas de jornada por integrante, imputadas a la actividad en curso | Cada integrante | Diaria, consolidada cada semana | Hoja de registro de horas en el repositorio, aprobada por el director o, en las horas del director, por otro integrante | El director; las horas por encima de 40 semanales las autoriza el cliente, sin superar el máximo legal |
+| Horas de jornada por integrante, imputadas a la actividad en curso y clasificadas como trabajo previsto o retrabajo | Cada integrante | Por sesión de trabajo, consolidada cada semana | Hoja de registro de horas en el repositorio, aprobada por el director o, en las horas del director, por otro integrante; resumen semanal por actividad en su issue | El director; las horas por encima de 40 semanales las autoriza el cliente, sin superar el máximo legal |
 | Costos no laborales | Director | Cuando llega cada factura | Carpeta de soportes del periodo en el repositorio | El director; los costos fuera de 06b los autoriza el cliente |
 | Informe de costos y valor ganado | Director | Cada cuatro semanas, con la factura | Informe en PDF en el repositorio, enviado al cliente | El cliente, con la tabla 26 |
 | Solicitudes de cambio | Quien la pide; el director registra el análisis | Cuando ocurre | Issue de la solicitud, con el análisis y la decisión firmada | El cliente y el director |
@@ -773,6 +836,9 @@ Con esos datos se calculan el CPI (EV/AC), el SPI (EV/PV) y el costo estimado pa
 | Decisiones | Quien la propone | Cuando ocurre | Issue de la actividad o página de la wiki (sección 8.2) | Según la tabla 28 |
 | No conformidades y defectos | Quien los encuentra | Cuando ocurre | Issue con severidad, responsable y fecha | El director; los críticos se informan al cliente |
 | Disponibilidad | I5 | Continua en producción; informe al final de cada medición | Datos del servicio de monitoreo e informe en el repositorio | El director; el cliente recibe el informe |
+| KPI de los procesos críticos | Responsable de cada KPI (tabla 33) | La de cada KPI | Comentario en el issue de la actividad medida, con los valores del numerador y el denominador | El director; un umbral cruzado abre un ciclo PDCA en un issue propio |
+| Fallos de diseño y unidades de integración | Quien revisa el diseño o hace la integración | Cuando ocurre | Issue de la anomalía, con la fecha de la primera observación y el elemento afectado | El responsable del proceso |
+| Medidas de calidad de producto y en uso | La ejecuta quien hace la prueba o la medición (por ejemplo, I5 la disponibilidad); la consolida el asignado del issue CAR de su característica | En el momento de cada medida (tablas 36 y 37) | Comentario en el issue MED y anexo del informe de pruebas | El director; un incumplimiento se registra como defecto (sección 8.7) |
 
 ### 8.2 Gestión de decisiones
 
@@ -809,7 +875,7 @@ Con esos datos se calculan el CPI (EV/AC), el SPI (EV/PV) y el costo estimado pa
 | RSG-10 | Proveedor de pasarela por definir o cambiado | Media | Alto | I4 | 2.240.000 | 4 (pagos reales), 7.6 y 8 (P8, C2 y C5) |
 | | **Bolsa de contingencia** | | | | **29.300.000** | |
 
-RSG-01 a RSG-08 son los riesgos del Paso 5. RSG-09 y RSG-10 los identificó el Paso 6 al construir la reserva de contingencia: su valoración (probabilidad media, impacto alto) y su costo están en la hoja del Paso 6, y la matriz RACI ya los incluía en la gestión de riesgos. Esta versión del plan los incorpora a la línea base de riesgos, con el mismo formulario de issue que los demás y con I4 como responsable, porque los dos vienen del módulo de pagos (decisión B6). Su significado no cambia el de RSG-02, que sigue siendo el procesamiento de confirmaciones de pago: RSG-09 trata el resultado de la auditoría y RSG-10, la elección de la pasarela. El responsable de cada riesgo es el asignado de su issue.
+RSG-01 a RSG-08 son los riesgos del Paso 5. RSG-09 y RSG-10 los identificó el Paso 6 al construir la reserva de contingencia: su valoración (probabilidad media, impacto alto) y su costo están en la hoja del Paso 6, y la matriz RACI ya los incluía en la gestión de riesgos. La versión 1.0 del plan los incorporó a la línea base de riesgos, con el mismo formulario de issue que los demás y con I4 como responsable, porque los dos vienen del módulo de pagos (decisión B6). Su significado no cambia el de RSG-02, que sigue siendo el procesamiento de confirmaciones de pago: RSG-09 trata el resultado de la auditoría y RSG-10, la elección de la pasarela. El responsable de cada riesgo es el asignado de su issue.
 
 **Seguimiento.** Cada responsable revisa su riesgo en cada control de avance (ACT-09, ACT-17, ACT-24 y ACT-35) y comenta en el issue si cambió. Cuando un riesgo de impacto alto se materializa, el director avisa al cliente en dos días hábiles y, si hace falta, pide el uso de su contingencia (sección 6.4). _Estado: planificado para ejecución._ **Implicaciones.** Con costo más honorario fijo, la contingencia es dinero del cliente: no se gasta sin su autorización, y lo que no se usa no se factura.
 
@@ -841,13 +907,15 @@ La comunicación pública del lanzamiento de la beta la hace el cliente. **Impli
 
 ### 8.6 Aseguramiento de la calidad
 
-**Adaptación y resultado.** I1 responde por el aseguramiento de la calidad (paquete 1.7) y todos los integrantes ejecutan revisiones. Nadie revisa un entregable del que sea autor. Las no conformidades se registran como issues con un responsable y una fecha; si no se corrigen antes del hito siguiente, se escalan al director y se informan al cliente. El plan está en la sección 6.5. _Estado: planificado para ejecución._ **Implicaciones.** Como I1 no tiene holgura (sección 5.1.2), las revisiones deben repartirse entre los demás integrantes.
+**Adaptación y resultado.** I1 responde por el aseguramiento de la calidad (paquete 1.7) y todos los integrantes ejecutan revisiones. Nadie revisa un entregable del que sea autor. Las no conformidades se registran como issues con un responsable y una fecha; si no se corrigen antes del hito siguiente, se escalan al director y se informan al cliente. El plan está en la sección 6.5.
+
+**Revisión cruzada con lista de verificación (PR-1).** Antes de cerrar una actividad de diseño (ACT-04, ACT-10, ACT-16 y ACT-25), un integrante distinto del autor revisa el diseño o la ficha de interfaz con una lista de verificación: completitud frente a los requisitos de interfaz y a los RNF, y los seis casos de error de la pasarela (confirmación repetida, demorada y fuera de orden, rechazo, formato no previsto y expiración). En la integración, cada unidad tiene una prueba asignada para cada caso de error antes de iniciarla, y su colección de pruebas la revisa un integrante distinto del autor. En ACT-30, que integra las confirmaciones de pago, revisan dos integrantes distintos del autor. Los hallazgos quedan como comentarios en el issue o en el *pull request*, y cada fallo que se descubra después se agrega a la lista. _Estado: planificado para ejecución._ **Implicaciones.** Como I1 no tiene holgura (sección 5.1.2), las revisiones se reparten entre los demás integrantes.
 
 ### 8.7 Medición
 
-**Adaptación.** La medición (6.3.7) compara los resultados de las pruebas y del monitoreo con los umbrales de los RNF, y el avance real con el plan. **Método.** Las medidas de gestión son las de [[06a-Intro-Estimacion]], sección 4.7, que salen de registros que el equipo genera; este plan agrega el CPI, el SPI y el uso de los fondos. **Resultado.** Tabla 31. _Estado: planificado para ejecución._ La recolección de datos reales empieza con la ejecución: el Paso 6 excluyó la tarea de recolectar datos porque esta entrega es de planificación.
+**Adaptación.** La medición (6.3.7) tiene cuatro partes: el avance y el costo del proyecto frente al plan, las medidas de calidad de producto, las de calidad en uso y los KPI de los procesos críticos. **Método.** Las medidas de gestión son las de [[06a-Intro-Estimacion]], sección 4.7, más el CPI, el SPI y el uso de los fondos. Las de producto y de calidad en uso son las de la Entrega 2 ([[E2-01a-Seleccion-Caracteristicas]], issues `[MED-XX]` y [[E2-02a-Calidad-En-Uso]]). Los KPI están en la sección 4.2. Todo sale de registros que el equipo ya genera (sección 8.1). **Resultado.** Tablas 31, 36 y 37 y el procedimiento de medición del retrabajo. _Estado: resultado de la planificación para el plan de medición; planificado para ejecución para la recolección de datos, que empieza con el proyecto._
 
-**Tabla 31. Medidas de la Entrega 1**
+**Tabla 31. Medidas de gestión del proyecto**
 
 | Pregunta | Medida | Línea base | Fuente |
 | -------- | ------ | ---------- | ------ |
@@ -856,10 +924,49 @@ La comunicación pública del lanzamiento de la beta la hace el cliente. **Impli
 | ¿Se estimó bien el tamaño? | Horas reales por incremento frente a las estimadas | 3.289 h de construcción | Registro de horas |
 | ¿Se mantiene el alcance? | FP o puntos agregados o retirados | 346,5 FP y 216 puntos | Solicitudes de cambio |
 | ¿Se consume la contingencia? | Bolsa autorizada y usada por riesgo | 29.300.000 | Issues de riesgo |
-| ¿La calidad es suficiente? | Pruebas superadas por incremento | 100 % de los criterios de aceptación | Informes de pruebas |
-| ¿La beta está disponible? | Disponibilidad e inactividad no programada | 99,5 % y menos de 0,5 % (RNF-03, RNF-04) | Monitoreo (tabla 16) |
+| ¿La calidad es suficiente? | Pruebas superadas por incremento; medidas de las tablas 36 y 37 | 100 % de los criterios de aceptación | Informes de pruebas e issues MED |
+| ¿Los procesos críticos funcionan? | KPI de la tabla 33 | Metas de la tabla 33 | Registro de horas, issues de actividades y de anomalías |
 
-Los indicadores de procesos, las medidas de calidad del producto y de calidad en uso y el ciclo PDCA de la Entrega 2 son borradores sin aprobar. No hacen parte de esta versión; la 2.0 los incorporará cuando el grupo los apruebe.
+**Medidas de calidad de producto.** El equipo seleccionó cuatro características de la ISO/IEC 25010:2011 a partir de los RNF: eficiencia de desempeño, usabilidad, fiabilidad y seguridad. Excluyó adecuación funcional, compatibilidad, mantenibilidad y portabilidad porque sus requisitos ya se verifican con los criterios de aceptación y las pruebas de la sección 8.9. Cada característica es un issue `[CAR-XX]` con sus dos medidas `[MED-XX]` como sub-issues, y la vista *Plan de Medición* del Project las agrupa.
+
+**Tabla 36. Medidas de calidad de producto (ISO/IEC 25023:2016)**
+
+| Característica | Medida | Umbral | RNF | Cuándo se mide |
+| -------------- | ------ | ------ | --- | -------------- |
+| CAR-01 Eficiencia de desempeño | MED-01 Tiempo medio de respuesta (PTb-1-G) | Media de 2 s o menos, y ninguna respuesta por encima de 2 s | RNF-02, RNF-10 | Pruebas de cada incremento que incorpore las funciones y verificación final (ACT-34), con 20 cursos y 50 usuarios concurrentes durante 30 minutos |
+| CAR-01 Eficiencia de desempeño | MED-02 Tiempo medio de finalización de carga (PTb-3-G) | Media menor a 3 s, y cada carga menor a 3 s | RNF-01, RNF-10 | Igual que MED-01 |
+| CAR-02 Usabilidad | MED-03 Consistencia operacional (UOp-1-G) | 1 en las tareas incluidas | RNF-05 | Revisiones de diseño y pruebas de cada incremento |
+| CAR-02 Usabilidad | MED-04 Accesibilidad para usuarios con discapacidad (UAc-1-G) | 1 para cada perfil evaluado, además del 100 % de los criterios WCAG A y AA aplicables | RNF-06 | Pruebas de los incrementos y verificación final (ACT-34), con la auditoría de accesibilidad |
+| CAR-03 Fiabilidad | MED-05 Disponibilidad del sistema (RAv-1-G) | 0,995 o más | RNF-03 | Ventana mensual de disponibilidad (tabla 16) |
+| CAR-03 Fiabilidad | MED-06 Tiempo medio de inactividad (RAv-2-G) | Menos de 0,005 × T ÷ B por interrupción, y la inactividad total menor a 0,5 % del mes | RNF-04 | Ventana mensual de disponibilidad (tabla 16) |
+| CAR-04 Seguridad | MED-07 Control del acceso a datos (SCo-1-G) | 1: ningún dato accesible sin autorización | RNF-09 | Pruebas de seguridad de cada incremento y antes de la aceptación |
+| CAR-04 Seguridad | MED-08 Conformidad con las reglas de autenticación (SAu-2-S) | 1: todas las reglas de RF-03 y RNF-08 verificadas | RNF-08 | Pruebas del Incremento 1 (ACT-14) y de la integración del flujo de compra (ACT-30) |
+
+Un resultado que no cumple su umbral se registra como defecto y se corrige según su severidad. Las medidas no crean condiciones de aceptación nuevas: las que corresponden a RNF de la tabla 15 siguen las reglas de la sección 4.5, y MED-05 y MED-06 se miden con el procedimiento de la tabla 16 durante la ventana mensual, que termina después del acta de aceptación final. MED-06 usa T, los minutos del mes, y B, el número de interrupciones no programadas; si no hubo interrupciones, se registra «No aplica» y se comprueba directamente que la inactividad total sea menor al 0,5 %.
+
+**Medidas de calidad en uso.** El equipo seleccionó cuatro de las cinco características de calidad en uso de la ISO/IEC 25010:2011: efectividad, eficiencia, satisfacción y ausencia de riesgo. Excluyó la cobertura del contexto porque el alcance solo incluye la web en los navegadores de RNF-07. Las medidas se aplican sobre tres escenarios de uso: ESC-01, compra e inscripción en un curso de pago con 2FA (estudiante, escritorio); ESC-02, estudio de una lección y presentación de una evaluación (estudiante, móvil); y ESC-03, publicación y edición de material (educador). La muestra piloto es de 15 estudiantes y 5 educadores.
+
+**Tabla 37. Medidas de calidad en uso (ISO/IEC 25022:2016)**
+
+| Medida | Escenarios | Umbral | Periodo piloto | Periodo de la beta |
+| ------ | ---------- | ------ | -------------- | ------------------ |
+| CU-01 Efectividad: tareas completadas (Ef-1-G) | ESC-01, ESC-02 y ESC-03 | 90 % o más en cada escenario (piloto: 27 de 30 en ESC-01, 14 de 15 en ESC-02 y 5 de 5 en ESC-03) | ACT-33 | Con al menos 10 intentos por escenario |
+| CU-02 Eficiencia: tiempo de tarea (Ey-1-G) | ESC-02 | Tiempo promedio de 300 s o menos, con al menos 14 de 15 participantes | ACT-33 | No se mide |
+| CU-03 Satisfacción: satisfacción general (SUs-1-G), con SUS | ESC-01, ESC-02 y ESC-03 | 4,0 o más sobre 5 para estudiantes y para educadores, y SUS de 68 o más en cada grupo | ACT-33 | Encuesta de la plataforma (RF-33) |
+| CU-04 Ausencia de riesgo: errores con consecuencias económicas (REc-8-G) | ESC-01 | 0 % (0 de 45 transacciones en *sandbox*; 0 % en producción con al menos 10 transacciones) | ACT-33 | Historial de transacciones (RF-26) frente al reporte de la pasarela |
+
+**Quién mide cada periodo.** El periodo piloto lo mide la consultora en las pruebas de aceptación con usuarios piloto, que son el paquete 1.8.3 de la EDT (figura 2). En el cronograma, esa sesión es la revisión del Incremento 3 con usuarios piloto (ACT-33, semana 29): es la tercera sesión con usuarios que presupuesta [[06b-Presupuesto-Curva-S]] y la primera en la que existen los tres escenarios. Ahí se miden CU-01 a CU-03, y también CU-04, porque sus 45 transacciones en *sandbox* son los 30 intentos de compra de los estudiantes piloto más 15 casos de borde (rechazos, confirmaciones demoradas y confirmaciones repetidas). La validación final (ACT-38) usa esos resultados. Los eventos de inicio y fin de flujo y del reproductor de video que necesitan CU-01 y CU-02 se preparan dentro de las horas de pruebas de ACT-31 y ACT-33.
+
+El periodo de la beta ocurre después del cierre del proyecto. E2-02a lo llama «mes 6», un nombre que viene del plazo original de seis meses; en este plan es el primer mes completo de operación después del acta de cierre. Lo mide el cliente con los registros que la plataforma ya ofrece: la encuesta (RF-33), el historial de transacciones (RF-26) y los informes (RF-20). Es el mismo tratamiento que OBJ-02. Con menos datos que la muestra mínima, el resultado se informa como preliminar y no se clasifica frente al umbral (E2-02a, sección 3).
+
+**Procedimiento de medición del retrabajo (KPI-1 de diseño y KPI-2 de integración).** El ciclo PDCA pidió describirlo en esta versión (tabla 35):
+
+1. Desde el primer día de cada actividad de diseño o de integración, cada integrante registra sus horas en la hoja de registro de horas con la categoría «trabajo previsto» o «retrabajo». Si es retrabajo, anota el fallo o la anomalía que lo originó. Los criterios para clasificar una hora son los de [[E2-03c-KPI-Diseño]], sección 4.1, y [[E2-03d-KPI-Integracion]], sección 4.2.
+2. El responsable del KPI (I3) revisa las horas de integración cada semana y las consolida al cierre de cada actividad de integración; las de diseño, en cada control de avance y al cierre de cada actividad de diseño. Deja el resultado en el issue de la actividad, con el numerador y el denominador.
+3. El KPI se informa en la reunión semanal de seguimiento (sección 8.1). Si el valor está entre la meta y el umbral, pasa a seguimiento. Si cruza el umbral, se abre un ciclo PDCA (sección 4.2).
+4. Si no hubo horas de diseño o de integración en el periodo, el KPI se registra como «No aplica», con la causa. Si faltan horas por registrar, se informa como «No calculable por datos incompletos» y no se da por cumplido.
+
+Como el registro de horas es el mismo que soporta las facturas de costos (sección 5.2.4), la categoría no agrega un registro aparte. **Implicaciones.** Las medidas de producto y las del periodo piloto se toman dentro de actividades que ya están en el cronograma, así que no cambian el costo estimado. MED-05 y MED-06 se miden en la ventana mensual, que paga la consultora como parte de la garantía (sección 9), y el periodo de la beta lo mide el cliente. Las horas de retrabajo entran al costo real como las demás horas registradas, dentro de los fondos autorizados. Si superan lo previsto por un riesgo materializado, la consultora pide usar la bolsa (sección 6.4); si vienen de un incumplimiento de la consultora, no son reconocibles (cláusula 7.4 del contrato).
 
 ### 8.8 Revisiones y auditorías
 
@@ -870,7 +977,8 @@ Los indicadores de procesos, las medidas de calidad del producto y de calidad en
 | Revisión o auditoría | Momento | Participantes | Estado |
 | -------------------- | ------- | ------------- | ------ |
 | Revisión de incremento | ACT-15, ACT-23 y ACT-33 | Cliente, usuarios piloto y equipo | Planificado para ejecución |
-| Control de avance y reevaluación de riesgos | ACT-09, ACT-17, ACT-24 y ACT-35 | Equipo, dirigido por el director | Planificado para ejecución |
+| Control de avance, reevaluación de riesgos y retrospectiva (PR-3) | ACT-09, ACT-17, ACT-24 y ACT-35 | Equipo, dirigido por el director | Planificado para ejecución |
+| Revisión de los KPI | Reunión semanal y controles de avance | Equipo; cada responsable de KPI presenta los suyos | Planificado para ejecución |
 | Revisión del informe de costos | Cada cuatro semanas | Director y representante del cliente | Planificado para ejecución |
 | Revisión cruzada de artefactos | Antes de integrar cada artefacto y de cada entrega | Un integrante distinto del autor. En este plan, cada sección la revisa un integrante distinto de quien la redactó | Planificado para ejecución |
 | Presentación a la alta gerencia | En cada entrega | Docente y monitor, que reciben la entrega (GP 2.10) | Planificado para ejecución |
@@ -879,7 +987,7 @@ Los indicadores de procesos, las medidas de calidad del producto y de calidad en
 
 ### 8.9 Verificación y validación
 
-**Adaptación.** Se aplican 6.4.9 y 6.4.11 de forma acumulada, como dice el Paso 4. **Resultado.** Cada incremento se verifica (6.4.9) contra los criterios de aceptación de sus RF y contra los RNF aplicables, de forma acumulada. En cada incremento, las pruebas de integración cubren los flujos completos entre módulos (inscripción, acceso a contenidos, progreso y certificación), como pide RSG-01. Las pruebas de pagos (ACT-30) cubren pagos aprobados, rechazados y pendientes y notificaciones repetidas, demoradas o fuera de orden, como pide RSG-02. La verificación final de RNF-01, RNF-02, RNF-06, RNF-07 y RNF-10 se hace en ACT-34; los RNF de seguridad, en las pruebas de cada incremento y en la auditoría; RNF-11, con la prueba de un cambio representativo. La validación (6.4.11) es parcial en cada revisión con usuarios piloto y completa antes de la transición (ACT-38). _Estado: planificado para ejecución._ **Implicaciones.** Estas pruebas son la evidencia de las obligaciones P4 y P5 del contrato.
+**Adaptación.** Se aplican 6.4.9 y 6.4.11 de forma acumulada, como dice el Paso 4. **Resultado.** Cada incremento se verifica (6.4.9) contra los criterios de aceptación de sus RF y contra los RNF aplicables, de forma acumulada. En cada incremento, las pruebas de integración cubren los flujos completos entre módulos (inscripción, acceso a contenidos, progreso y certificación), como pide RSG-01. Las pruebas de pagos (ACT-30) cubren pagos aprobados y pendientes, y los seis casos de error de la pasarela: confirmación repetida, demorada y fuera de orden, rechazo, formato no previsto y expiración, como piden RSG-02 y el ciclo PDCA (tabla 35). El diseño de la interfaz de pagos (ACT-04 y ACT-25) define cómo se trata cada caso, y cada unidad de integración tiene una prueba asignada para cada uno antes de iniciarla. La verificación final de RNF-01, RNF-02, RNF-06, RNF-07 y RNF-10 se hace en ACT-34; los RNF de seguridad, en las pruebas de cada incremento y en la auditoría; RNF-11, con la prueba de un cambio representativo. La validación (6.4.11) es parcial en cada revisión con usuarios piloto y completa antes de la transición (ACT-38); en la revisión del Incremento 3 (ACT-33) se miden además las medidas de calidad en uso del periodo piloto (tabla 37). _Estado: planificado para ejecución._ **Implicaciones.** Estas pruebas son la evidencia de las obligaciones P4 y P5 del contrato.
 
 ---
 
@@ -974,9 +1082,9 @@ Los indicadores de procesos, las medidas de calidad del producto y de calidad en
 
 ## Anexo B. Decisiones de este plan y brechas declaradas
 
-### B.1 Decisiones sobre lo que dejaron abierto los Pasos 1 a 7
+### B.1 Decisiones sobre lo que dejaron abierto los Pasos 1 a 7 y la Entrega 2
 
-Al consolidar los Pasos 1 a 7 aparecieron cifras que no cuadraban, actividades sin responsable y temas que ninguna página resolvía. Este plan los resolvió con lo que ya estaba en la wiki. La última columna dice qué cambia frente a las páginas anteriores; donde haya diferencia, prevalecen este plan y el contrato.
+Al consolidar los Pasos 1 a 7 (versión 1.0) y el plan de calidad de la Entrega 2 (versión 2.0) aparecieron cifras que no cuadraban, actividades sin responsable y temas que ninguna página resolvía. Este plan los resolvió con lo que ya estaba en la wiki. La última columna dice qué cambia frente a las páginas anteriores; donde haya diferencia, prevalecen este plan y el contrato.
 
 **Tabla B.1. Decisiones de este plan**
 
@@ -1001,7 +1109,12 @@ Al consolidar los Pasos 1 a 7 aparecieron cifras que no cuadraban, actividades s
 | B17 | Elección de la pasarela | La consultora la recomienda a más tardar el segundo día de ACT-04 y el cliente la aprueba en dos días hábiles, dentro de ACT-04 (tabla 28) | La cuenta y las comisiones son del cliente | Ninguno |
 | B18 | Prueba de mantenibilidad (RNF-11) | Se hace en una rama que no se integra ni se despliega (tabla 15) | El issue #95 propone tocar la integración de pagos, que ya estaría auditada | Ninguno |
 | B19 | Coordinación de asesorías | I3 coordina la asesoría en Ley 1581 y la auditoría de accesibilidad (sección 6.6) | La hoja no las asignaba | Ninguno |
-| B20 | Plazo y precio en las páginas anteriores | Prevalece el plazo de 36 semanas y el contrato de costo más honorario fijo | Así lo pidió el monitor y lo anunció 06a, sección 7 | 04b (OBJ-01), 04c, 05a, 07c y el issue RSG-04 hablan de seis meses; 04c y 06a, sección 2, de un precio comprometido; 06a, secciones 7 y 8, dice «cercana al 90 %», y su tabla da 96 % |
+| B20 | Plazo y precio en las páginas anteriores | Prevalece el plazo de 36 semanas y el contrato de costo más honorario fijo | Así lo pidió el monitor y lo anunció 06a, sección 7 | 04b (OBJ-01), 04c, 05a, 07c y el issue RSG-04 hablan de seis meses; 04c y 06a, sección 2, de un precio comprometido; 06a, secciones 7 y 8, dice «cercana al 90 %», y su tabla da 96 %; y [[E2-02a-Calidad-En-Uso]] llama «mes 6» al periodo de la beta (sección 8.7) |
+| B21 | Momento de las medidas de calidad en uso | El periodo piloto, que E2-02a ubica en el paquete 1.8.3 de la EDT, se mide en ACT-33, semana 29 (sección 8.7) | Es la tercera sesión con usuarios piloto que presupuesta 06b y la primera en la que existen los tres escenarios | El paquete 1.8.3 queda asociado a ACT-33 en el cronograma |
+| B22 | Periodo de la beta de la calidad en uso | Lo mide el cliente con los registros de RF-20, RF-26 y RF-33 | Ocurre después del cierre del proyecto, como OBJ-02 | E2-02a no decía quién mide ese periodo; este plan se lo asigna al cliente |
+| B23 | Lo que estandarizó el ciclo PDCA | Se adopta desde la planificación: escenarios de error en RI-01 durante ACT-01, evaluados con la sección 6.2 como pedía el ciclo, regla de confirmaciones en el diseño de pagos, prueba por caso de error en cada unidad y revisión de la colección de pruebas (tabla 35) | El ciclo es simulado; aplicar sus lecciones antes evita el retrabajo que mostró | RI-01, 07d y 07e quedan descritos así en este plan |
+| B24 | Registro del retrabajo | Se registra en la misma hoja de horas que soporta las facturas, con una columna de categoría, y cada semana se deja un resumen en el issue de la actividad (sección 8.7) | Un solo registro sirve para los costos y para los KPI | E2-05a registraba las horas directamente en el issue; el issue queda con el resumen |
+| B25 | Responsables de los KPI | I1 para planificación; I3 para diseño e integración (tabla 33) | Son los puntos de vista de cada objetivo GQM y los roles de la tabla 18 | Ninguno |
 
 ### B.2 Brechas declaradas
 
@@ -1011,6 +1124,5 @@ Son secciones de la norma que el proyecto todavía no cubre. Se declaran en luga
 
 | Sección | Brecha | Por qué | Cómo se cubrirá |
 | ------- | ------ | ------- | --------------- |
-| 4.2 Plan de mejora de procesos | No hay evaluación periódica de los procesos; solo lecciones aprendidas en cada control de avance | La mejora de procesos es el tema de la Entrega 2 | Versión 2.0 del plan, con los indicadores, el ciclo PDCA y las prácticas de mejora que apruebe el grupo |
-| 5.1.4 Plan de capacitación del personal | No hay plan formal; dos necesidades se cubren con estudio autónomo en ACT-04 y ACT-08 | GP 2.5 se excluyó en los ejercicios de adaptación de los Pasos 2, 4, 5 y 6 | Se revisa en la versión 2.0 |
+| 5.1.4 Plan de capacitación del personal | No hay plan formal; dos necesidades se cubren con estudio autónomo en ACT-04 y ACT-08 | GP 2.5 se excluyó en los ejercicios de adaptación de los Pasos 2, 4, 5 y 6, y las prácticas de la Entrega 2 tampoco exigen capacitación formal | Se mantiene el estudio autónomo dentro de las actividades |
 | 8.2 Gestión de decisiones | Solo hay una práctica mínima de registro (tabla 28) | El proceso 6.3.3 no se seleccionó en el Paso 3 | Se mantiene la práctica mínima; no se planea seleccionar el proceso |
