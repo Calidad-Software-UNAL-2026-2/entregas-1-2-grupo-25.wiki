@@ -6,7 +6,7 @@
 | ----- | ----- |
 | Proyecto | TechEdu: plataforma de cursos técnicos en línea, versión beta |
 | Documento | Plan de Gestión del Proyecto (PMP) |
-| Versión | 1.0, versión de la oferta para la Entrega 1 |
+| Versión | 1.0 |
 | Organización emisora | Consultora Grupo 25, Calidad de Software, UNAL 2026-2 |
 | Fecha de esta versión | 2026-12-13 |
 | Norma de referencia | ISO/IEC/IEEE 16326:2009, cláusula 5 y figura 1 (estructura del plan de gestión del proyecto) |
