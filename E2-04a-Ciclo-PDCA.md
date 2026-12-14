@@ -1,4 +1,4 @@
-z# Entrega 2 · Paso 4a — Ciclo PDCA
+Entrega 2  Paso 4a — Ciclo PDCA
 
 > **Tipo de documento:** página de trabajo del equipo. Todo el Paso 4 se documenta en esta página.
 >
