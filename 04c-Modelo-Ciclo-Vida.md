@@ -38,22 +38,22 @@ Relación con el mapa de procesos. El flujo principal conecta P-03 → P-04 → 
 
 ### Distribución aproximada en el tiempo
 
-| Etapa | Meses (aprox.) | Procesos clave | Hito de cierre |
+| Etapa | Semanas | Procesos clave | Hito de cierre |
 | --- | --- | --- | --- |
-| Etapa 0: base común | 1 | P-03 y P-04, con alcance inicial acotado | Base general del producto y arquitectura inicial establecidas |
-| Incremento 1 | 2 | P-03, P-04, P-05 y P-06 | Acceso, catálogo e inscripción gratuita funcionando |
-| Incremento 2 | 3 y primera mitad del 4 | P-03, P-04, P-05 y P-06 | Experiencia de aprendizaje completa |
-| Incremento 3 | Segunda mitad del 4 y 5 | P-03, P-04, P-05 y P-06 | Certificación, administración, encuesta y compras operativas |
-| Etapa 4: estabilización y lanzamiento | 6 | P-06 y P-07 | Beta en producción con cinco cursos |
-| Etapa 4 (continuación): operación asistida | Después del lanzamiento. Duración según el Paso 8 | P-07 | Acta de cierre tras completar la operación asistida |
+| Etapa 0: base común | 1 a 5 | P-03 y P-04, con alcance inicial acotado | Base general del producto y arquitectura inicial establecidas |
+| Incremento 1 | 5 a 9 | P-03, P-04, P-05 y P-06 | Acceso, catálogo e inscripción gratuita funcionando |
+| Incremento 2 | 9 a 16 | P-03, P-04, P-05 y P-06 | Experiencia de aprendizaje completa |
+| Incremento 3 | 17 a 29 | P-03, P-04, P-05 y P-06 | Certificación, administración, encuesta y compras operativas |
+| Etapa 4: estabilización y lanzamiento | 29 a 32 | P-06 y P-07 | Beta en producción con cinco cursos (límite: semana 34) |
+| Etapa 4 (continuación): operación asistida | 32 a 34 | P-07 | Acta de cierre tras ocho días hábiles de operación asistida (límite: semana 36) |
 
 El Incremento 3 recibe más tiempo que el Incremento 1 porque concentra más requisitos e incluye la integración con la pasarela de pagos. El cronograma detallado del Paso 6 ([[06a-Intro-Estimacion]]) se construye a partir de esta distribución y de los paquetes de trabajo de la EDT.
 
-La distribución temporal es preliminar. El esfuerzo de especificación de requisitos y diseño detallado se incluye en cada incremento; la etapa inicial contempla únicamente la base general del producto y la arquitectura necesaria para comenzar. Las duraciones se precisarán en el Paso 6 mediante la estimación de los paquetes de trabajo.
+En el Paso 4 esta distribución se hizo en meses, sobre el plazo de seis meses del modelo verbal. La estimación del Paso 6 la reemplazó por las semanas del cronograma nivelado que muestra la tabla, con un plazo de 36 semanas ([[08a-PMP]], sección 1.1.4). El esfuerzo de especificación de requisitos y diseño detallado se incluye en cada incremento; la etapa inicial contempla únicamente la base general del producto y la arquitectura necesaria para comenzar.
 
 ### 4.6.4 Justificación
 
-1. Fecha de beta fija y no negociable. El modelo verbal fija seis meses. Con entregas incrementales, el cliente cuenta con producto funcionando desde el segundo mes. Si surge un retraso, el equipo podrá proponer que algunas funcionalidades pasen a una entrega posterior. El cambio de alcance se tramitará mediante el procedimiento de control de cambios.
+1. Fecha de beta comprometida. El modelo verbal pedía seis meses; la estimación del Paso 6 mostró que el alcance no cabe en ese plazo, y el plazo acordado es de 36 semanas ([[06a-Intro-Estimacion]], sección 7). Con entregas incrementales, el cliente cuenta con producto funcionando desde la semana 9, al cierre del Incremento 1. Si surge un retraso, el equipo podrá proponer que algunas funcionalidades pasen a una entrega posterior (RF-28, RF-30 y RF-20). El cambio de alcance se tramitará mediante el procedimiento de control de cambios.
 2. Las metas del proyecto solo se validan con usuarios reales. Un SUS de al menos 68 y una tasa de finalización del 70 % dependen de cómo los usuarios viven la plataforma. Las revisiones con usuarios piloto al cierre de cada incremento permiten corregir la usabilidad antes del lanzamiento, y no descubrir los problemas en la validación final.
 3. Desarrollo progresivo de requisitos y diseño. La organización de TechEdu en módulos permite distribuir las funcionalidades entre los tres incrementos. Se establece una arquitectura inicial acotada y, dentro de cada incremento, se detallan y revisan sus requisitos y su diseño, incorporando los ajustes derivados de las revisiones anteriores.
 4. El orden de los incrementos sigue el recorrido del estudiante (registrarse → inscribirse → aprender → certificarse → comprar más cursos) y las dependencias técnicas entre módulos, de modo que cada incremento se apoya en el anterior.
@@ -64,6 +64,6 @@ La distribución temporal es preliminar. El esfuerzo de especificación de requi
 
 | Modelo | Por qué no se eligió |
 | --- | --- |
-| Cascada | Toda la validación con usuarios ocurre al final; un SUS insuficiente o un retraso se detectarían cuando ya no hay margen dentro de los seis meses. |
+| Cascada | Toda la validación con usuarios ocurre al final; un SUS insuficiente o un retraso se detectarían cuando ya no hay margen dentro del plazo. |
 | Paralelo | No hay ramas independientes (como hardware y software); los módulos de TechEdu dependen unos de otros y comparten arquitectura. |
-| Ágil puro (Scrum sin planificación de alcance) | El escenario es una licitación con alcance, plazo y precio comprometidos en un contrato; se necesita una planificación con línea base, aunque la ejecución dentro de cada incremento sea iterativa. |
+| Ágil puro (Scrum sin planificación de alcance) | El escenario es una licitación con alcance y plazo comprometidos en un contrato y un límite de costos; se necesita una planificación con línea base, aunque la ejecución dentro de cada incremento sea iterativa. |

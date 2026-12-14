@@ -8,20 +8,20 @@ Fuentes. Modelo verbal TechEdu, su extensión con la oferta mixta de cursos grat
 
 | ID | Objetivo | Indicador de cumplimiento |
 | --- | --- | --- |
-| OBJ-01 | Lanzar la versión beta en seis meses | Beta en producción al cierre del mes 6 con al menos 5 cursos publicados. |
+| OBJ-01 | Lanzar la versión beta en el plazo acordado | Beta en producción a más tardar en la semana 34 y acta de cierre presentada a más tardar en la semana 36, con al menos 5 cursos publicados. El modelo verbal pedía seis meses; la estimación del Paso 6 mostró que el alcance no cabe en ese plazo ([[06a-Intro-Estimacion]], sección 7) y el plan adoptó 36 semanas ([[08a-PMP]], sección 1.1.1). |
 | OBJ-02 | Favorecer la finalización de cursos (N-4) | Tasa de finalización ≥ 70 % entre los inscritos durante la beta. |
 | OBJ-03 | Ofrecer una experiencia usable y accesible (RNF-05, RNF-06) | SUS ≥ 68 y conformidad con WCAG 2.1 nivel AA. |
 | OBJ-04 | Asegurar una operación confiable y rápida (RNF-01 a RNF-04) | Disponibilidad ≥ 99,5 %, inactividad no programada < 0,5 % mensual, respuesta ≤ 2 s y carga de páginas principales < 3 s. |
 | OBJ-05 | Proteger la información y los pagos (RNF-08, RNF-09, RNF-12 a RNF-15) | 2FA activa, datos sensibles cifrados, ningún dato de tarjeta en TechEdu y cero hallazgos críticos o altos en la auditoría externa de pagos. |
 | OBJ-06 | Sostener la operación con la oferta mixta (N-6) | Flujo de compra completo en la beta: carrito, pago, inscripción automática, recibo, reembolso y registro de regalías. |
 | OBJ-07 | Medir la satisfacción de los usuarios (N-5) | Encuesta aplicada en TechEdu (RF-33) y resultados consolidados por el equipo al cierre de la beta. |
-| OBJ-08 | Cumplir el plan del proyecto | Desviaciones de cronograma y presupuesto dentro de las reservas del Paso 6, detalladas en [[06b-Presupuesto-Curva-S]]. |
+| OBJ-08 | Cumplir el plan del proyecto | Índices de desempeño de costo y de cronograma dentro de los umbrales de control y costo final dentro del límite de costos reconocibles ([[08a-PMP]], secciones 5.2.4 y 6.4). |
 
 ## 4.2 Restricciones del proyecto
 
 | Tipo | Restricción |
 | --- | --- |
-| Gestión | Seis meses desde el inicio del proyecto hasta el lanzamiento de la beta en producción, fijados por el modelo verbal; la operación asistida comienza después del lanzamiento y su duración se precisa en [[08a-PMP]] y [[08b-Contrato]]. Un equipo de cinco integrantes y el presupuesto aprobado en el Paso 6, con sus reservas. |
+| Gestión | 36 semanas desde el inicio del proyecto: la beta en producción a más tardar en la semana 34 y el acta de cierre a más tardar en la semana 36. El modelo verbal fijaba seis meses; el plazo se amplió con la estimación del Paso 6. La operación asistida dura ocho días hábiles después de la puesta en producción ([[08a-PMP]] y [[08b-Contrato]]). Un equipo de cinco integrantes y un contrato de costo más honorario fijo con límite de costos, construido con el presupuesto del Paso 6. |
 | Tecnología | React (frontend), Node.js (backend) y MongoDB en la nube (RI-02), fijados por el modelo verbal, con una arquitectura modular alineada con MOD-01 a MOD-08 (RNF-10, RNF-11). |
 | Calidad | Los umbrales de rendimiento, disponibilidad, usabilidad y compatibilidad del Paso 2 (RNF-01 a RNF-07). [supuesto] Compatibilidad con las dos últimas versiones de Chrome, Firefox, Edge y Safari, de escritorio y móviles. |
 | Servicios externos | Cobros y reembolsos por una pasarela de pagos (RI-01); contenido multimedia (RI-03) y correo transaccional (RI-04) mediante servicios externos. |
@@ -43,7 +43,7 @@ La versión beta de TechEdu, con los módulos del Paso 2:
 - MOD-00 Transversal: requisitos de calidad comunes (RNF-01 a RNF-07 y RNF-09 a RNF-11).
 - Integraciones RI-01 a RI-05 y RI-08.
 - Aseguramiento de calidad, incluida la auditoría externa del módulo de pagos (RNF-15).
-- Despliegue de la beta, carga de los cinco cursos iniciales y entrega de la documentación técnica y de usuario. El alcance incluye la operación asistida de la beta desde su puesta en producción hasta el cierre del proyecto. La duración y los criterios de cierre se precisan en el Paso 8, en [[08a-PMP]] y [[08b-Contrato]].
+- Despliegue de la beta, carga de los cinco cursos iniciales y entrega de la documentación técnica y de usuario. El alcance incluye la operación asistida de la beta durante ocho días hábiles, desde su puesta en producción hasta el cierre del proyecto. Sus criterios de cierre están en [[08a-PMP]], sección 4.5, y en [[08b-Contrato]], cláusula 4.
 
 ## 4.4 Qué no entra en el alcance
 
