@@ -14,7 +14,7 @@ Registren aquí el reparto antes de empezar.
 |---|---|
 | Brayan Uribe Sierra| Paso 5 — gestión de riesgos |
 | Jerson Pemberthy Castaño | Paso 6 — estimación, cronograma y presupuesto |
-| Luis Miguel Orozco Hincapie | Paso 7 — proceso 1: |
+| Luis Miguel Orozco Hincapie | Paso 7 — Planificación del proyecto |
 | Daniel Steven de la Rosa Narváez | Paso 7 — proceso 2: |
 | | Paso 7 — proceso 3: |
 
