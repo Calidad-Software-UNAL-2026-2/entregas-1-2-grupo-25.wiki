@@ -1,5 +1,8 @@
 # TechEdu: Plan de Gestión del Proyecto (PMP)
 
+_Revisado por el equipo y validado para la entrega. 13/12/2026 8:50 p.m._
+
+
 ## Portada
 
 | Campo | Valor |
