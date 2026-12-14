@@ -6,7 +6,7 @@ La página 03a-Mapa-Procesos-Caracterizacion reúne las fichas de los procesos e
 
 ## 2. Selección y tailoring de procesos
 
-Se seleccionaron 24 procesos de ISO/IEC/IEEE 12207:2017. Las tres categorías reflejan la función de cada proceso en TechEdu. Los códigos P-01 a P-09 conservan la correspondencia con los bloques del Paso 4 y aparecen junto a las fichas correspondientes.
+Se seleccionaron 23 procesos de ISO/IEC/IEEE 12207:2017. Las tres categorías reflejan la función de cada proceso en TechEdu. Los códigos P-01 a P-09 conservan la correspondencia con los bloques del Paso 4 y aparecen junto a las fichas correspondientes.
 
 El Suministro (6.1.2) se incorpora como proceso de apoyo contractual porque el equipo participa como proveedor en la licitación. La Adquisición (6.1.1) queda fuera de la selección: el alcance contempla integrar servicios externos y no desarrolla un proceso independiente para su contratación.
 
