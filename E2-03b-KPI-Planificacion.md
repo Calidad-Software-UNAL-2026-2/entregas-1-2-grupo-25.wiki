@@ -55,5 +55,3 @@ Si cambia la disponibilidad, la asignación se revisará utilizando la nueva cap
 - Los resultados se obtendrían de los documentos y registros existentes. Las observaciones y decisiones pueden documentarse en los issues correspondientes, sin crear una herramienta adicional.
 - Las metas y los umbrales son criterios propuestos por el equipo para TechEdu. No son valores establecidos por ISO/IEC/IEEE 12207 ni por CMMI.
 - Una alerta requiere analizar la causa y decidir el ajuste correspondiente. No autoriza por sí sola a ampliar el alcance, desplazar la entrega o eliminar las pruebas necesarias.
-
-> **Recuerde:** un KPI mide **el proceso** (cómo trabaja el equipo: tiempos, esfuerzo, retrabajo, cumplimiento, defectos detectados…), **no el producto**. "El tiempo de respuesta del sistema es menor a 2 s" es una medida de producto (Paso 1). En cambio, "porcentaje de requisitos funcionales cuyos criterios de aceptación fueron validados con el cliente antes de iniciar su desarrollo" es un KPI del proceso de requisitos.
